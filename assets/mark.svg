@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" role="img" aria-label="SayMore">
+<title>SayMore</title>
+<rect width="160" height="160" rx="36" fill="#1535C0"/>
+<path fill="#FFFDF5" d="M60 26h70l-14 24H60a9 9 0 0 0 0 18h40a33 33 0 0 1 0 66H69l-27 17 7-17H25l14-24h61a9 9 0 0 0 0-18H60a33 33 0 0 1 0-66Z"/>
+<circle cx="130" cy="61" r="9" fill="#FFD744"/>
+</svg>

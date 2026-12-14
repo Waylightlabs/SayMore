@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="SayMore">
+<title>SayMore</title>
+<rect width="1200" height="340" fill="#FAF9F3"/>
+<g transform="translate(72 90)"><rect width="160" height="160" rx="36" fill="#1535C0"/>
+<path fill="#FFFDF5" d="M60 26h70l-14 24H60a9 9 0 0 0 0 18h40a33 33 0 0 1 0 66H69l-27 17 7-17H25l14-24h61a9 9 0 0 0 0-18H60a33 33 0 0 1 0-66Z"/>
+<circle cx="130" cy="61" r="9" fill="#FFD744"/></g>
+<text x="280" y="183" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="110" letter-spacing="-4" fill="#16171B">SayMore</text>
+<text x="289" y="247" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="32" letter-spacing="1" fill="#16171B">把需求说清楚，把方法留给 AI。</text>
+<path d="M960 88h166" stroke="#1535C0" stroke-width="4"/>
+<text x="1126" y="123" text-anchor="end" font-family="Arial, sans-serif" font-weight="bold" font-size="20" letter-spacing="2" fill="#1535C0">Waylightlabs</text>
+</svg>
