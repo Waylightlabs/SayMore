@@ -142,4 +142,4 @@
 
 如果你只是想查一个项目的最新版本，给个项目链接就够了。用不着把一句话写成一页纸，更不用把每个老版本都翻一遍。
 
-[参与维护](CONTRIBUTING.md) · [验收用例](evals/acceptance.md) · [更新记录](CHANGELOG.md) · [MIT 许可](LICENSE)
+[参与维护](CONTRIBUTING.md) · [验收用例](evals/acceptance.md) · [0.4.3 盲评记录](evals/review-0.4.3.md) · [更新记录](CHANGELOG.md) · [MIT 许可](LICENSE)
