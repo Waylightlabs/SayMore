@@ -1,12 +1,20 @@
 # SayMore
 
-[简体中文](README.md)
+[简体中文](README.md) · [More examples in Chinese](examples/README.md)
 
-SayMore turns a rough idea, spoken request, or existing draft into a standalone task prompt that another AI can act on. It clarifies the result, the acceptance criteria, and the choices that actually matter, without turning a small request into a much larger job.
+You can usually explain what you want in a conversation. Writing a complete prompt for an AI that wasn't part of that conversation is harder. You know what would make the result disappointing, but you don't want to write a full spec or prescribe every implementation detail.
 
-**Try it:** “Use SayMore to write a prompt for a community-event notice. Older residents need to know when and where to show up. I haven't decided the time or place; give me a draft anyway.”
+SayMore gives you a prompt you can hand to another AI. Start with your own words, even if they're rough. The useful part is making clear what counts as done and what would make the finished result wrong.
 
-SayMore keeps unconfirmed facts as placeholders. It reads only the relevant reference: visual and spatial work, writing, product and development, research, or handoff. If none fits, it follows the actual goal. It drafts prompts rather than executing the underlying task.
+**What you might say:** “Make a signup page for our neighborhood event. People will use their phones. No accounts. They should know when they've signed up, and nobody should be able to sign up once it's full.”
+
+**What you could hand off:**
+
+> Build a mobile signup page residents can use without creating an account. After a successful submission, show a clear confirmation rather than just clearing the form. Once capacity is reached, stop accepting submissions and explain why.
+>
+> If the event name, time, location, or capacity hasn't been supplied, leave it as replaceable information rather than making it up. Deliver a working page. On a phone, try one signup while spots are available and another when the event is full. The first should succeed and be visibly confirmed; the second should be blocked with a clear explanation. Use whatever layout and framework best fit that outcome.
+
+A complete prompt isn't always a long one. If all you need is the latest version of a project, SayMore should ask for the missing project if necessary, not turn the request into a release audit. It writes the brief; another AI does the work.
 
 Download the [release ZIP](https://github.com/Waylightlabs/SayMore/releases), or copy the whole [saymore/](saymore/) directory into a host that supports [Agent Skills](https://agentskills.io/specification). Keep `SKILL.md` and `references/` together. The skill has no runtime scripts, packages, or API keys.
 
